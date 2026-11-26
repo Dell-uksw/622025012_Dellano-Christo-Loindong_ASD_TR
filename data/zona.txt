@@ -1,11 +1,1 @@
-5
-Resepsionis
-Kandang Kucing
-Kandang Anjing
-Ruang Grooming
-Klinik
-1 1 1 0 0 
-1 0 1 1 0 
-1 1 0 1 1 
-0 1 1 0 1 
-0 0 1 1 0 
+
